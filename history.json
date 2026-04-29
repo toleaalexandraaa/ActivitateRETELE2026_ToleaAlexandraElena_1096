@@ -1,0 +1,14 @@
+{
+    "Enter filename (with extension)": [
+        "File uploaded",
+        "File read"
+    ],
+    "test1.txt": [
+        "File uploaded",
+        "File read",
+        "File edited",
+        "File read",
+        "File downloaded",
+        "Renamed from model_test.txt to test1.txt"
+    ]
+}
